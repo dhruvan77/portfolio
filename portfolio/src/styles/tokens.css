@@ -1,0 +1,21 @@
+:root {
+  --color-obsidian: #0B0A09;
+  --color-umber: #15120F;
+  --color-umber-elevated: #1D1915;
+  --color-bone: #E9E2D3;
+  --color-bone-muted: #B8B0A0;
+  --color-copper: #D07A3C;
+  --color-copper-bright: #E49456;
+  --color-steel: #6F7A86;
+  --color-steel-soft: #96A1AD;
+  --color-border: rgba(233, 226, 211, 0.14);
+  --color-border-strong: rgba(208, 122, 60, 0.45);
+  --color-status-live: #5E9C76;
+  --color-status-muted: #8C8578;
+
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Inter Tight', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --ease-architectural: cubic-bezier(0.16, 1, 0.3, 1);
+}
